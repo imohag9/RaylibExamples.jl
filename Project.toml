@@ -1,0 +1,15 @@
+name = "RaylibExamples"
+uuid = "e4b9e3e2-27b0-4c0f-b8bb-80c93647268c"
+version = "0.0.1"
+authors = ["imohag9 <souidi.hamza90@gmail.com> and contributors"]
+
+[deps]
+CEnum = "fa961155-64e5-5f13-b03f-caf6b980ea82"
+RaylibWrapper = "94d0a5c0-cbff-40d6-acf3-68cde29ba2e2"
+
+[compat]
+CEnum = "0.5.0"
+RaylibWrapper = "0.1.0"
+julia = "1.11"
+
+
